@@ -1,0 +1,56 @@
+
+[{
+ "name": "fold_rank2_mut_10mer_template_hit_0_chains_c.cif",
+ "queryIndices": [
+  1,
+  9,
+  8,
+  2,
+  0,
+  5,
+  3,
+  7,
+  4,
+  6
+ ],
+ "templateIndices": [
+  155,
+  163,
+  162,
+  156,
+  154,
+  159,
+  157,
+  161,
+  158,
+  160
+ ]
+}
+,{
+ "name": "fold_rank2_mut_10mer_template_hit_1_chains_c.cif",
+ "queryIndices": [
+  1,
+  9,
+  5,
+  2,
+  8,
+  0,
+  3,
+  7,
+  4,
+  6
+ ],
+ "templateIndices": [
+  147,
+  155,
+  151,
+  148,
+  154,
+  146,
+  149,
+  153,
+  150,
+  152
+ ]
+}
+]

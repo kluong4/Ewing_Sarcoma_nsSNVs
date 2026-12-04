@@ -1,0 +1,69 @@
+! Template-derived ambiguous interface restraints; not measured distances.
+! Same HLA active residues for WT and mutant; peptide residues are passive.
+! 2.0 2.0 0.0 gives an effective-distance interval 0-2 A under AIR averaging.
+assign (segid A and resid 5)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 7)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 9)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 45)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 59)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 63)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 66)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 67)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 70)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 73)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 76)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 77)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 80)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 81)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 84)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 97)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 99)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 114)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 116)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 123)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 142)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 143)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 146)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 147)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 150)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 152)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 155)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 156)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 158)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 159)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 163)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 167)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0
+assign (segid A and resid 171)
+       (segid B and (resid 1 or resid 2 or resid 3 or resid 4 or resid 5 or resid 6 or resid 7 or resid 8 or resid 9 or resid 10 or resid 11)) 2.0 2.0 0.0

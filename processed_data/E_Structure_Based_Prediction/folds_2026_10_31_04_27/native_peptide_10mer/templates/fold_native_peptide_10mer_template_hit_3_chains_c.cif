@@ -1,0 +1,1062 @@
+data_4jfd
+#
+_entry.id 4jfd
+#
+loop_
+_chem_comp.formula
+_chem_comp.formula_weight
+_chem_comp.id
+_chem_comp.mon_nstd_flag
+_chem_comp.name
+_chem_comp.pdbx_synonyms
+_chem_comp.type
+"C3 H7 N O2"     89.093  ALA y ALANINE                        ? "L-peptide linking" 
+"C6 H15 N4 O2 1" 175.209 ARG y ARGININE                       ? "L-peptide linking" 
+"C4 H8 N2 O3"    132.118 ASN y ASPARAGINE                     ? "L-peptide linking" 
+"C4 H7 N O4"     133.103 ASP y "ASPARTIC ACID"                ? "L-peptide linking" 
+"C3 H7 N O2 S"   121.158 CYS y CYSTEINE                       ? "L-peptide linking" 
+"C5 H10 N2 O3"   146.144 GLN y GLUTAMINE                      ? "L-peptide linking" 
+"C5 H9 N O4"     147.129 GLU y "GLUTAMIC ACID"                ? "L-peptide linking" 
+"C2 H5 N O2"     75.067  GLY y GLYCINE                        ? "peptide linking"   
+"C6 H10 N3 O2 1" 156.162 HIS y HISTIDINE                      ? "L-peptide linking" 
+"H2 O"           18.015  HOH . WATER                          ? non-polymer         
+"C6 H13 N O2"    131.173 ILE y ISOLEUCINE                     ? "L-peptide linking" 
+"C6 H13 N O2"    131.173 LEU y LEUCINE                        ? "L-peptide linking" 
+"C6 H15 N2 O2 1" 147.195 LYS y LYSINE                         ? "L-peptide linking" 
+"C5 H11 N O2 S"  149.211 MET y METHIONINE                     ? "L-peptide linking" 
+"C9 H11 N O2"    165.189 PHE y PHENYLALANINE                  ? "L-peptide linking" 
+"C5 H9 N O2"     115.130 PRO y PROLINE                        ? "L-peptide linking" 
+"C3 H7 N O3"     105.093 SER y SERINE                         ? "L-peptide linking" 
+"O4 S -2"        96.063  SO4 . "SULFATE ION"                  ? non-polymer         
+"C7 H17 N O3"    163.215 TAM . TRIS(HYDROXYETHYL)AMINOMETHANE ? non-polymer         
+"C4 H9 N O3"     119.119 THR y THREONINE                      ? "L-peptide linking" 
+"C11 H12 N2 O2"  204.225 TRP y TRYPTOPHAN                     ? "L-peptide linking" 
+"C9 H11 N O3"    181.189 TYR y TYROSINE                       ? "L-peptide linking" 
+"C5 H11 N O2"    117.146 VAL y VALINE                         ? "L-peptide linking" 
+#
+loop_
+_chem_comp_atom.atom_id
+_chem_comp_atom.charge
+_chem_comp_atom.comp_id
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_ordinal
+_chem_comp_atom.type_symbol
+N    ? ALA ? ? ? ? 1   N 
+CA   ? ALA ? ? ? ? 2   C 
+C    ? ALA ? ? ? ? 3   C 
+O    ? ALA ? ? ? ? 4   O 
+CB   ? ALA ? ? ? ? 5   C 
+OXT  ? ALA ? ? ? ? 6   O 
+H    ? ALA ? ? ? ? 7   H 
+H2   ? ALA ? ? ? ? 8   H 
+HA   ? ALA ? ? ? ? 9   H 
+HB1  ? ALA ? ? ? ? 10  H 
+HB2  ? ALA ? ? ? ? 11  H 
+HB3  ? ALA ? ? ? ? 12  H 
+HXT  ? ALA ? ? ? ? 13  H 
+N    ? ARG ? ? ? ? 14  N 
+CA   ? ARG ? ? ? ? 15  C 
+C    ? ARG ? ? ? ? 16  C 
+O    ? ARG ? ? ? ? 17  O 
+CB   ? ARG ? ? ? ? 18  C 
+CG   ? ARG ? ? ? ? 19  C 
+CD   ? ARG ? ? ? ? 20  C 
+NE   ? ARG ? ? ? ? 21  N 
+CZ   ? ARG ? ? ? ? 22  C 
+NH1  ? ARG ? ? ? ? 23  N 
+NH2  ? ARG ? ? ? ? 24  N 
+OXT  ? ARG ? ? ? ? 25  O 
+H    ? ARG ? ? ? ? 26  H 
+H2   ? ARG ? ? ? ? 27  H 
+HA   ? ARG ? ? ? ? 28  H 
+HB2  ? ARG ? ? ? ? 29  H 
+HB3  ? ARG ? ? ? ? 30  H 
+HG2  ? ARG ? ? ? ? 31  H 
+HG3  ? ARG ? ? ? ? 32  H 
+HD2  ? ARG ? ? ? ? 33  H 
+HD3  ? ARG ? ? ? ? 34  H 
+HE   ? ARG ? ? ? ? 35  H 
+HH11 ? ARG ? ? ? ? 36  H 
+HH12 ? ARG ? ? ? ? 37  H 
+HH21 ? ARG ? ? ? ? 38  H 
+HH22 ? ARG ? ? ? ? 39  H 
+HXT  ? ARG ? ? ? ? 40  H 
+N    ? ASN ? ? ? ? 41  N 
+CA   ? ASN ? ? ? ? 42  C 
+C    ? ASN ? ? ? ? 43  C 
+O    ? ASN ? ? ? ? 44  O 
+CB   ? ASN ? ? ? ? 45  C 
+CG   ? ASN ? ? ? ? 46  C 
+OD1  ? ASN ? ? ? ? 47  O 
+ND2  ? ASN ? ? ? ? 48  N 
+OXT  ? ASN ? ? ? ? 49  O 
+H    ? ASN ? ? ? ? 50  H 
+H2   ? ASN ? ? ? ? 51  H 
+HA   ? ASN ? ? ? ? 52  H 
+HB2  ? ASN ? ? ? ? 53  H 
+HB3  ? ASN ? ? ? ? 54  H 
+HD21 ? ASN ? ? ? ? 55  H 
+HD22 ? ASN ? ? ? ? 56  H 
+HXT  ? ASN ? ? ? ? 57  H 
+N    ? ASP ? ? ? ? 58  N 
+CA   ? ASP ? ? ? ? 59  C 
+C    ? ASP ? ? ? ? 60  C 
+O    ? ASP ? ? ? ? 61  O 
+CB   ? ASP ? ? ? ? 62  C 
+CG   ? ASP ? ? ? ? 63  C 
+OD1  ? ASP ? ? ? ? 64  O 
+OD2  ? ASP ? ? ? ? 65  O 
+OXT  ? ASP ? ? ? ? 66  O 
+H    ? ASP ? ? ? ? 67  H 
+H2   ? ASP ? ? ? ? 68  H 
+HA   ? ASP ? ? ? ? 69  H 
+HB2  ? ASP ? ? ? ? 70  H 
+HB3  ? ASP ? ? ? ? 71  H 
+HD2  ? ASP ? ? ? ? 72  H 
+HXT  ? ASP ? ? ? ? 73  H 
+N    ? CYS ? ? ? ? 74  N 
+CA   ? CYS ? ? ? ? 75  C 
+C    ? CYS ? ? ? ? 76  C 
+O    ? CYS ? ? ? ? 77  O 
+CB   ? CYS ? ? ? ? 78  C 
+SG   ? CYS ? ? ? ? 79  S 
+OXT  ? CYS ? ? ? ? 80  O 
+H    ? CYS ? ? ? ? 81  H 
+H2   ? CYS ? ? ? ? 82  H 
+HA   ? CYS ? ? ? ? 83  H 
+HB2  ? CYS ? ? ? ? 84  H 
+HB3  ? CYS ? ? ? ? 85  H 
+HG   ? CYS ? ? ? ? 86  H 
+HXT  ? CYS ? ? ? ? 87  H 
+N    ? GLN ? ? ? ? 88  N 
+CA   ? GLN ? ? ? ? 89  C 
+C    ? GLN ? ? ? ? 90  C 
+O    ? GLN ? ? ? ? 91  O 
+CB   ? GLN ? ? ? ? 92  C 
+CG   ? GLN ? ? ? ? 93  C 
+CD   ? GLN ? ? ? ? 94  C 
+OE1  ? GLN ? ? ? ? 95  O 
+NE2  ? GLN ? ? ? ? 96  N 
+OXT  ? GLN ? ? ? ? 97  O 
+H    ? GLN ? ? ? ? 98  H 
+H2   ? GLN ? ? ? ? 99  H 
+HA   ? GLN ? ? ? ? 100 H 
+HB2  ? GLN ? ? ? ? 101 H 
+HB3  ? GLN ? ? ? ? 102 H 
+HG2  ? GLN ? ? ? ? 103 H 
+HG3  ? GLN ? ? ? ? 104 H 
+HE21 ? GLN ? ? ? ? 105 H 
+HE22 ? GLN ? ? ? ? 106 H 
+HXT  ? GLN ? ? ? ? 107 H 
+N    ? GLU ? ? ? ? 108 N 
+CA   ? GLU ? ? ? ? 109 C 
+C    ? GLU ? ? ? ? 110 C 
+O    ? GLU ? ? ? ? 111 O 
+CB   ? GLU ? ? ? ? 112 C 
+CG   ? GLU ? ? ? ? 113 C 
+CD   ? GLU ? ? ? ? 114 C 
+OE1  ? GLU ? ? ? ? 115 O 
+OE2  ? GLU ? ? ? ? 116 O 
+OXT  ? GLU ? ? ? ? 117 O 
+H    ? GLU ? ? ? ? 118 H 
+H2   ? GLU ? ? ? ? 119 H 
+HA   ? GLU ? ? ? ? 120 H 
+HB2  ? GLU ? ? ? ? 121 H 
+HB3  ? GLU ? ? ? ? 122 H 
+HG2  ? GLU ? ? ? ? 123 H 
+HG3  ? GLU ? ? ? ? 124 H 
+HE2  ? GLU ? ? ? ? 125 H 
+HXT  ? GLU ? ? ? ? 126 H 
+N    ? GLY ? ? ? ? 127 N 
+CA   ? GLY ? ? ? ? 128 C 
+C    ? GLY ? ? ? ? 129 C 
+O    ? GLY ? ? ? ? 130 O 
+OXT  ? GLY ? ? ? ? 131 O 
+H    ? GLY ? ? ? ? 132 H 
+H2   ? GLY ? ? ? ? 133 H 
+HA2  ? GLY ? ? ? ? 134 H 
+HA3  ? GLY ? ? ? ? 135 H 
+HXT  ? GLY ? ? ? ? 136 H 
+N    ? HIS ? ? ? ? 137 N 
+CA   ? HIS ? ? ? ? 138 C 
+C    ? HIS ? ? ? ? 139 C 
+O    ? HIS ? ? ? ? 140 O 
+CB   ? HIS ? ? ? ? 141 C 
+CG   ? HIS ? ? ? ? 142 C 
+ND1  ? HIS ? ? ? ? 143 N 
+CD2  ? HIS ? ? ? ? 144 C 
+CE1  ? HIS ? ? ? ? 145 C 
+NE2  ? HIS ? ? ? ? 146 N 
+OXT  ? HIS ? ? ? ? 147 O 
+H    ? HIS ? ? ? ? 148 H 
+H2   ? HIS ? ? ? ? 149 H 
+HA   ? HIS ? ? ? ? 150 H 
+HB2  ? HIS ? ? ? ? 151 H 
+HB3  ? HIS ? ? ? ? 152 H 
+HD1  ? HIS ? ? ? ? 153 H 
+HD2  ? HIS ? ? ? ? 154 H 
+HE1  ? HIS ? ? ? ? 155 H 
+HE2  ? HIS ? ? ? ? 156 H 
+HXT  ? HIS ? ? ? ? 157 H 
+O    ? HOH ? ? ? ? 158 O 
+H1   ? HOH ? ? ? ? 159 H 
+H2   ? HOH ? ? ? ? 160 H 
+N    ? ILE ? ? ? ? 161 N 
+CA   ? ILE ? ? ? ? 162 C 
+C    ? ILE ? ? ? ? 163 C 
+O    ? ILE ? ? ? ? 164 O 
+CB   ? ILE ? ? ? ? 165 C 
+CG1  ? ILE ? ? ? ? 166 C 
+CG2  ? ILE ? ? ? ? 167 C 
+CD1  ? ILE ? ? ? ? 168 C 
+OXT  ? ILE ? ? ? ? 169 O 
+H    ? ILE ? ? ? ? 170 H 
+H2   ? ILE ? ? ? ? 171 H 
+HA   ? ILE ? ? ? ? 172 H 
+HB   ? ILE ? ? ? ? 173 H 
+HG12 ? ILE ? ? ? ? 174 H 
+HG13 ? ILE ? ? ? ? 175 H 
+HG21 ? ILE ? ? ? ? 176 H 
+HG22 ? ILE ? ? ? ? 177 H 
+HG23 ? ILE ? ? ? ? 178 H 
+HD11 ? ILE ? ? ? ? 179 H 
+HD12 ? ILE ? ? ? ? 180 H 
+HD13 ? ILE ? ? ? ? 181 H 
+HXT  ? ILE ? ? ? ? 182 H 
+N    ? LEU ? ? ? ? 183 N 
+CA   ? LEU ? ? ? ? 184 C 
+C    ? LEU ? ? ? ? 185 C 
+O    ? LEU ? ? ? ? 186 O 
+CB   ? LEU ? ? ? ? 187 C 
+CG   ? LEU ? ? ? ? 188 C 
+CD1  ? LEU ? ? ? ? 189 C 
+CD2  ? LEU ? ? ? ? 190 C 
+OXT  ? LEU ? ? ? ? 191 O 
+H    ? LEU ? ? ? ? 192 H 
+H2   ? LEU ? ? ? ? 193 H 
+HA   ? LEU ? ? ? ? 194 H 
+HB2  ? LEU ? ? ? ? 195 H 
+HB3  ? LEU ? ? ? ? 196 H 
+HG   ? LEU ? ? ? ? 197 H 
+HD11 ? LEU ? ? ? ? 198 H 
+HD12 ? LEU ? ? ? ? 199 H 
+HD13 ? LEU ? ? ? ? 200 H 
+HD21 ? LEU ? ? ? ? 201 H 
+HD22 ? LEU ? ? ? ? 202 H 
+HD23 ? LEU ? ? ? ? 203 H 
+HXT  ? LEU ? ? ? ? 204 H 
+N    ? LYS ? ? ? ? 205 N 
+CA   ? LYS ? ? ? ? 206 C 
+C    ? LYS ? ? ? ? 207 C 
+O    ? LYS ? ? ? ? 208 O 
+CB   ? LYS ? ? ? ? 209 C 
+CG   ? LYS ? ? ? ? 210 C 
+CD   ? LYS ? ? ? ? 211 C 
+CE   ? LYS ? ? ? ? 212 C 
+NZ   ? LYS ? ? ? ? 213 N 
+OXT  ? LYS ? ? ? ? 214 O 
+H    ? LYS ? ? ? ? 215 H 
+H2   ? LYS ? ? ? ? 216 H 
+HA   ? LYS ? ? ? ? 217 H 
+HB2  ? LYS ? ? ? ? 218 H 
+HB3  ? LYS ? ? ? ? 219 H 
+HG2  ? LYS ? ? ? ? 220 H 
+HG3  ? LYS ? ? ? ? 221 H 
+HD2  ? LYS ? ? ? ? 222 H 
+HD3  ? LYS ? ? ? ? 223 H 
+HE2  ? LYS ? ? ? ? 224 H 
+HE3  ? LYS ? ? ? ? 225 H 
+HZ1  ? LYS ? ? ? ? 226 H 
+HZ2  ? LYS ? ? ? ? 227 H 
+HZ3  ? LYS ? ? ? ? 228 H 
+HXT  ? LYS ? ? ? ? 229 H 
+N    ? MET ? ? ? ? 230 N 
+CA   ? MET ? ? ? ? 231 C 
+C    ? MET ? ? ? ? 232 C 
+O    ? MET ? ? ? ? 233 O 
+CB   ? MET ? ? ? ? 234 C 
+CG   ? MET ? ? ? ? 235 C 
+SD   ? MET ? ? ? ? 236 S 
+CE   ? MET ? ? ? ? 237 C 
+OXT  ? MET ? ? ? ? 238 O 
+H    ? MET ? ? ? ? 239 H 
+H2   ? MET ? ? ? ? 240 H 
+HA   ? MET ? ? ? ? 241 H 
+HB2  ? MET ? ? ? ? 242 H 
+HB3  ? MET ? ? ? ? 243 H 
+HG2  ? MET ? ? ? ? 244 H 
+HG3  ? MET ? ? ? ? 245 H 
+HE1  ? MET ? ? ? ? 246 H 
+HE2  ? MET ? ? ? ? 247 H 
+HE3  ? MET ? ? ? ? 248 H 
+HXT  ? MET ? ? ? ? 249 H 
+N    ? PHE ? ? ? ? 250 N 
+CA   ? PHE ? ? ? ? 251 C 
+C    ? PHE ? ? ? ? 252 C 
+O    ? PHE ? ? ? ? 253 O 
+CB   ? PHE ? ? ? ? 254 C 
+CG   ? PHE ? ? ? ? 255 C 
+CD1  ? PHE ? ? ? ? 256 C 
+CD2  ? PHE ? ? ? ? 257 C 
+CE1  ? PHE ? ? ? ? 258 C 
+CE2  ? PHE ? ? ? ? 259 C 
+CZ   ? PHE ? ? ? ? 260 C 
+OXT  ? PHE ? ? ? ? 261 O 
+H    ? PHE ? ? ? ? 262 H 
+H2   ? PHE ? ? ? ? 263 H 
+HA   ? PHE ? ? ? ? 264 H 
+HB2  ? PHE ? ? ? ? 265 H 
+HB3  ? PHE ? ? ? ? 266 H 
+HD1  ? PHE ? ? ? ? 267 H 
+HD2  ? PHE ? ? ? ? 268 H 
+HE1  ? PHE ? ? ? ? 269 H 
+HE2  ? PHE ? ? ? ? 270 H 
+HZ   ? PHE ? ? ? ? 271 H 
+HXT  ? PHE ? ? ? ? 272 H 
+N    ? PRO ? ? ? ? 273 N 
+CA   ? PRO ? ? ? ? 274 C 
+C    ? PRO ? ? ? ? 275 C 
+O    ? PRO ? ? ? ? 276 O 
+CB   ? PRO ? ? ? ? 277 C 
+CG   ? PRO ? ? ? ? 278 C 
+CD   ? PRO ? ? ? ? 279 C 
+OXT  ? PRO ? ? ? ? 280 O 
+H    ? PRO ? ? ? ? 281 H 
+HA   ? PRO ? ? ? ? 282 H 
+HB2  ? PRO ? ? ? ? 283 H 
+HB3  ? PRO ? ? ? ? 284 H 
+HG2  ? PRO ? ? ? ? 285 H 
+HG3  ? PRO ? ? ? ? 286 H 
+HD2  ? PRO ? ? ? ? 287 H 
+HD3  ? PRO ? ? ? ? 288 H 
+HXT  ? PRO ? ? ? ? 289 H 
+N    ? SER ? ? ? ? 290 N 
+CA   ? SER ? ? ? ? 291 C 
+C    ? SER ? ? ? ? 292 C 
+O    ? SER ? ? ? ? 293 O 
+CB   ? SER ? ? ? ? 294 C 
+OG   ? SER ? ? ? ? 295 O 
+OXT  ? SER ? ? ? ? 296 O 
+H    ? SER ? ? ? ? 297 H 
+H2   ? SER ? ? ? ? 298 H 
+HA   ? SER ? ? ? ? 299 H 
+HB2  ? SER ? ? ? ? 300 H 
+HB3  ? SER ? ? ? ? 301 H 
+HG   ? SER ? ? ? ? 302 H 
+HXT  ? SER ? ? ? ? 303 H 
+S    ? SO4 ? ? ? ? 304 S 
+O1   ? SO4 ? ? ? ? 305 O 
+O2   ? SO4 ? ? ? ? 306 O 
+O3   ? SO4 ? ? ? ? 307 O 
+O4   ? SO4 ? ? ? ? 308 O 
+C    ? TAM ? ? ? ? 309 C 
+C1   ? TAM ? ? ? ? 310 C 
+C2   ? TAM ? ? ? ? 311 C 
+C3   ? TAM ? ? ? ? 312 C 
+C4   ? TAM ? ? ? ? 313 C 
+C5   ? TAM ? ? ? ? 314 C 
+C6   ? TAM ? ? ? ? 315 C 
+N    ? TAM ? ? ? ? 316 N 
+O4   ? TAM ? ? ? ? 317 O 
+O5   ? TAM ? ? ? ? 318 O 
+O6   ? TAM ? ? ? ? 319 O 
+H11  ? TAM ? ? ? ? 320 H 
+H12  ? TAM ? ? ? ? 321 H 
+H21  ? TAM ? ? ? ? 322 H 
+H22  ? TAM ? ? ? ? 323 H 
+H31  ? TAM ? ? ? ? 324 H 
+H32  ? TAM ? ? ? ? 325 H 
+H41  ? TAM ? ? ? ? 326 H 
+H42  ? TAM ? ? ? ? 327 H 
+H51  ? TAM ? ? ? ? 328 H 
+H52  ? TAM ? ? ? ? 329 H 
+H61  ? TAM ? ? ? ? 330 H 
+H62  ? TAM ? ? ? ? 331 H 
+HN1  ? TAM ? ? ? ? 332 H 
+HN2  ? TAM ? ? ? ? 333 H 
+HO4  ? TAM ? ? ? ? 334 H 
+HO5  ? TAM ? ? ? ? 335 H 
+HO6  ? TAM ? ? ? ? 336 H 
+N    ? THR ? ? ? ? 337 N 
+CA   ? THR ? ? ? ? 338 C 
+C    ? THR ? ? ? ? 339 C 
+O    ? THR ? ? ? ? 340 O 
+CB   ? THR ? ? ? ? 341 C 
+OG1  ? THR ? ? ? ? 342 O 
+CG2  ? THR ? ? ? ? 343 C 
+OXT  ? THR ? ? ? ? 344 O 
+H    ? THR ? ? ? ? 345 H 
+H2   ? THR ? ? ? ? 346 H 
+HA   ? THR ? ? ? ? 347 H 
+HB   ? THR ? ? ? ? 348 H 
+HG1  ? THR ? ? ? ? 349 H 
+HG21 ? THR ? ? ? ? 350 H 
+HG22 ? THR ? ? ? ? 351 H 
+HG23 ? THR ? ? ? ? 352 H 
+HXT  ? THR ? ? ? ? 353 H 
+N    ? TRP ? ? ? ? 354 N 
+CA   ? TRP ? ? ? ? 355 C 
+C    ? TRP ? ? ? ? 356 C 
+O    ? TRP ? ? ? ? 357 O 
+CB   ? TRP ? ? ? ? 358 C 
+CG   ? TRP ? ? ? ? 359 C 
+CD1  ? TRP ? ? ? ? 360 C 
+CD2  ? TRP ? ? ? ? 361 C 
+NE1  ? TRP ? ? ? ? 362 N 
+CE2  ? TRP ? ? ? ? 363 C 
+CE3  ? TRP ? ? ? ? 364 C 
+CZ2  ? TRP ? ? ? ? 365 C 
+CZ3  ? TRP ? ? ? ? 366 C 
+CH2  ? TRP ? ? ? ? 367 C 
+OXT  ? TRP ? ? ? ? 368 O 
+H    ? TRP ? ? ? ? 369 H 
+H2   ? TRP ? ? ? ? 370 H 
+HA   ? TRP ? ? ? ? 371 H 
+HB2  ? TRP ? ? ? ? 372 H 
+HB3  ? TRP ? ? ? ? 373 H 
+HD1  ? TRP ? ? ? ? 374 H 
+HE1  ? TRP ? ? ? ? 375 H 
+HE3  ? TRP ? ? ? ? 376 H 
+HZ2  ? TRP ? ? ? ? 377 H 
+HZ3  ? TRP ? ? ? ? 378 H 
+HH2  ? TRP ? ? ? ? 379 H 
+HXT  ? TRP ? ? ? ? 380 H 
+N    ? TYR ? ? ? ? 381 N 
+CA   ? TYR ? ? ? ? 382 C 
+C    ? TYR ? ? ? ? 383 C 
+O    ? TYR ? ? ? ? 384 O 
+CB   ? TYR ? ? ? ? 385 C 
+CG   ? TYR ? ? ? ? 386 C 
+CD1  ? TYR ? ? ? ? 387 C 
+CD2  ? TYR ? ? ? ? 388 C 
+CE1  ? TYR ? ? ? ? 389 C 
+CE2  ? TYR ? ? ? ? 390 C 
+CZ   ? TYR ? ? ? ? 391 C 
+OH   ? TYR ? ? ? ? 392 O 
+OXT  ? TYR ? ? ? ? 393 O 
+H    ? TYR ? ? ? ? 394 H 
+H2   ? TYR ? ? ? ? 395 H 
+HA   ? TYR ? ? ? ? 396 H 
+HB2  ? TYR ? ? ? ? 397 H 
+HB3  ? TYR ? ? ? ? 398 H 
+HD1  ? TYR ? ? ? ? 399 H 
+HD2  ? TYR ? ? ? ? 400 H 
+HE1  ? TYR ? ? ? ? 401 H 
+HE2  ? TYR ? ? ? ? 402 H 
+HH   ? TYR ? ? ? ? 403 H 
+HXT  ? TYR ? ? ? ? 404 H 
+N    ? VAL ? ? ? ? 405 N 
+CA   ? VAL ? ? ? ? 406 C 
+C    ? VAL ? ? ? ? 407 C 
+O    ? VAL ? ? ? ? 408 O 
+CB   ? VAL ? ? ? ? 409 C 
+CG1  ? VAL ? ? ? ? 410 C 
+CG2  ? VAL ? ? ? ? 411 C 
+OXT  ? VAL ? ? ? ? 412 O 
+H    ? VAL ? ? ? ? 413 H 
+H2   ? VAL ? ? ? ? 414 H 
+HA   ? VAL ? ? ? ? 415 H 
+HB   ? VAL ? ? ? ? 416 H 
+HG11 ? VAL ? ? ? ? 417 H 
+HG12 ? VAL ? ? ? ? 418 H 
+HG13 ? VAL ? ? ? ? 419 H 
+HG21 ? VAL ? ? ? ? 420 H 
+HG22 ? VAL ? ? ? ? 421 H 
+HG23 ? VAL ? ? ? ? 422 H 
+HXT  ? VAL ? ? ? ? 423 H 
+#
+loop_
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.comp_id
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.value_order
+N   CA   ALA N N sing 
+N   H    ALA N N sing 
+N   H2   ALA N N sing 
+CA  C    ALA N N sing 
+CA  CB   ALA N N sing 
+CA  HA   ALA N N sing 
+C   O    ALA N N doub 
+C   OXT  ALA N N sing 
+CB  HB1  ALA N N sing 
+CB  HB2  ALA N N sing 
+CB  HB3  ALA N N sing 
+OXT HXT  ALA N N sing 
+N   CA   ARG N N sing 
+N   H    ARG N N sing 
+N   H2   ARG N N sing 
+CA  C    ARG N N sing 
+CA  CB   ARG N N sing 
+CA  HA   ARG N N sing 
+C   O    ARG N N doub 
+C   OXT  ARG N N sing 
+CB  CG   ARG N N sing 
+CB  HB2  ARG N N sing 
+CB  HB3  ARG N N sing 
+CG  CD   ARG N N sing 
+CG  HG2  ARG N N sing 
+CG  HG3  ARG N N sing 
+CD  NE   ARG N N sing 
+CD  HD2  ARG N N sing 
+CD  HD3  ARG N N sing 
+NE  CZ   ARG N N sing 
+NE  HE   ARG N N sing 
+CZ  NH1  ARG N N sing 
+CZ  NH2  ARG N N doub 
+NH1 HH11 ARG N N sing 
+NH1 HH12 ARG N N sing 
+NH2 HH21 ARG N N sing 
+NH2 HH22 ARG N N sing 
+OXT HXT  ARG N N sing 
+N   CA   ASN N N sing 
+N   H    ASN N N sing 
+N   H2   ASN N N sing 
+CA  C    ASN N N sing 
+CA  CB   ASN N N sing 
+CA  HA   ASN N N sing 
+C   O    ASN N N doub 
+C   OXT  ASN N N sing 
+CB  CG   ASN N N sing 
+CB  HB2  ASN N N sing 
+CB  HB3  ASN N N sing 
+CG  OD1  ASN N N doub 
+CG  ND2  ASN N N sing 
+ND2 HD21 ASN N N sing 
+ND2 HD22 ASN N N sing 
+OXT HXT  ASN N N sing 
+N   CA   ASP N N sing 
+N   H    ASP N N sing 
+N   H2   ASP N N sing 
+CA  C    ASP N N sing 
+CA  CB   ASP N N sing 
+CA  HA   ASP N N sing 
+C   O    ASP N N doub 
+C   OXT  ASP N N sing 
+CB  CG   ASP N N sing 
+CB  HB2  ASP N N sing 
+CB  HB3  ASP N N sing 
+CG  OD1  ASP N N doub 
+CG  OD2  ASP N N sing 
+OD2 HD2  ASP N N sing 
+OXT HXT  ASP N N sing 
+N   CA   CYS N N sing 
+N   H    CYS N N sing 
+N   H2   CYS N N sing 
+CA  C    CYS N N sing 
+CA  CB   CYS N N sing 
+CA  HA   CYS N N sing 
+C   O    CYS N N doub 
+C   OXT  CYS N N sing 
+CB  SG   CYS N N sing 
+CB  HB2  CYS N N sing 
+CB  HB3  CYS N N sing 
+SG  HG   CYS N N sing 
+OXT HXT  CYS N N sing 
+N   CA   GLN N N sing 
+N   H    GLN N N sing 
+N   H2   GLN N N sing 
+CA  C    GLN N N sing 
+CA  CB   GLN N N sing 
+CA  HA   GLN N N sing 
+C   O    GLN N N doub 
+C   OXT  GLN N N sing 
+CB  CG   GLN N N sing 
+CB  HB2  GLN N N sing 
+CB  HB3  GLN N N sing 
+CG  CD   GLN N N sing 
+CG  HG2  GLN N N sing 
+CG  HG3  GLN N N sing 
+CD  OE1  GLN N N doub 
+CD  NE2  GLN N N sing 
+NE2 HE21 GLN N N sing 
+NE2 HE22 GLN N N sing 
+OXT HXT  GLN N N sing 
+N   CA   GLU N N sing 
+N   H    GLU N N sing 
+N   H2   GLU N N sing 
+CA  C    GLU N N sing 
+CA  CB   GLU N N sing 
+CA  HA   GLU N N sing 
+C   O    GLU N N doub 
+C   OXT  GLU N N sing 
+CB  CG   GLU N N sing 
+CB  HB2  GLU N N sing 
+CB  HB3  GLU N N sing 
+CG  CD   GLU N N sing 
+CG  HG2  GLU N N sing 
+CG  HG3  GLU N N sing 
+CD  OE1  GLU N N doub 
+CD  OE2  GLU N N sing 
+OE2 HE2  GLU N N sing 
+OXT HXT  GLU N N sing 
+N   CA   GLY N N sing 
+N   H    GLY N N sing 
+N   H2   GLY N N sing 
+CA  C    GLY N N sing 
+CA  HA2  GLY N N sing 
+CA  HA3  GLY N N sing 
+C   O    GLY N N doub 
+C   OXT  GLY N N sing 
+OXT HXT  GLY N N sing 
+N   CA   HIS N N sing 
+N   H    HIS N N sing 
+N   H2   HIS N N sing 
+CA  C    HIS N N sing 
+CA  CB   HIS N N sing 
+CA  HA   HIS N N sing 
+C   O    HIS N N doub 
+C   OXT  HIS N N sing 
+CB  CG   HIS N N sing 
+CB  HB2  HIS N N sing 
+CB  HB3  HIS N N sing 
+CG  ND1  HIS Y N sing 
+CG  CD2  HIS Y N doub 
+ND1 CE1  HIS Y N doub 
+ND1 HD1  HIS N N sing 
+CD2 NE2  HIS Y N sing 
+CD2 HD2  HIS N N sing 
+CE1 NE2  HIS Y N sing 
+CE1 HE1  HIS N N sing 
+NE2 HE2  HIS N N sing 
+OXT HXT  HIS N N sing 
+O   H1   HOH N N sing 
+O   H2   HOH N N sing 
+N   CA   ILE N N sing 
+N   H    ILE N N sing 
+N   H2   ILE N N sing 
+CA  C    ILE N N sing 
+CA  CB   ILE N N sing 
+CA  HA   ILE N N sing 
+C   O    ILE N N doub 
+C   OXT  ILE N N sing 
+CB  CG1  ILE N N sing 
+CB  CG2  ILE N N sing 
+CB  HB   ILE N N sing 
+CG1 CD1  ILE N N sing 
+CG1 HG12 ILE N N sing 
+CG1 HG13 ILE N N sing 
+CG2 HG21 ILE N N sing 
+CG2 HG22 ILE N N sing 
+CG2 HG23 ILE N N sing 
+CD1 HD11 ILE N N sing 
+CD1 HD12 ILE N N sing 
+CD1 HD13 ILE N N sing 
+OXT HXT  ILE N N sing 
+N   CA   LEU N N sing 
+N   H    LEU N N sing 
+N   H2   LEU N N sing 
+CA  C    LEU N N sing 
+CA  CB   LEU N N sing 
+CA  HA   LEU N N sing 
+C   O    LEU N N doub 
+C   OXT  LEU N N sing 
+CB  CG   LEU N N sing 
+CB  HB2  LEU N N sing 
+CB  HB3  LEU N N sing 
+CG  CD1  LEU N N sing 
+CG  CD2  LEU N N sing 
+CG  HG   LEU N N sing 
+CD1 HD11 LEU N N sing 
+CD1 HD12 LEU N N sing 
+CD1 HD13 LEU N N sing 
+CD2 HD21 LEU N N sing 
+CD2 HD22 LEU N N sing 
+CD2 HD23 LEU N N sing 
+OXT HXT  LEU N N sing 
+N   CA   LYS N N sing 
+N   H    LYS N N sing 
+N   H2   LYS N N sing 
+CA  C    LYS N N sing 
+CA  CB   LYS N N sing 
+CA  HA   LYS N N sing 
+C   O    LYS N N doub 
+C   OXT  LYS N N sing 
+CB  CG   LYS N N sing 
+CB  HB2  LYS N N sing 
+CB  HB3  LYS N N sing 
+CG  CD   LYS N N sing 
+CG  HG2  LYS N N sing 
+CG  HG3  LYS N N sing 
+CD  CE   LYS N N sing 
+CD  HD2  LYS N N sing 
+CD  HD3  LYS N N sing 
+CE  NZ   LYS N N sing 
+CE  HE2  LYS N N sing 
+CE  HE3  LYS N N sing 
+NZ  HZ1  LYS N N sing 
+NZ  HZ2  LYS N N sing 
+NZ  HZ3  LYS N N sing 
+OXT HXT  LYS N N sing 
+N   CA   MET N N sing 
+N   H    MET N N sing 
+N   H2   MET N N sing 
+CA  C    MET N N sing 
+CA  CB   MET N N sing 
+CA  HA   MET N N sing 
+C   O    MET N N doub 
+C   OXT  MET N N sing 
+CB  CG   MET N N sing 
+CB  HB2  MET N N sing 
+CB  HB3  MET N N sing 
+CG  SD   MET N N sing 
+CG  HG2  MET N N sing 
+CG  HG3  MET N N sing 
+SD  CE   MET N N sing 
+CE  HE1  MET N N sing 
+CE  HE2  MET N N sing 
+CE  HE3  MET N N sing 
+OXT HXT  MET N N sing 
+N   CA   PHE N N sing 
+N   H    PHE N N sing 
+N   H2   PHE N N sing 
+CA  C    PHE N N sing 
+CA  CB   PHE N N sing 
+CA  HA   PHE N N sing 
+C   O    PHE N N doub 
+C   OXT  PHE N N sing 
+CB  CG   PHE N N sing 
+CB  HB2  PHE N N sing 
+CB  HB3  PHE N N sing 
+CG  CD1  PHE Y N doub 
+CG  CD2  PHE Y N sing 
+CD1 CE1  PHE Y N sing 
+CD1 HD1  PHE N N sing 
+CD2 CE2  PHE Y N doub 
+CD2 HD2  PHE N N sing 
+CE1 CZ   PHE Y N doub 
+CE1 HE1  PHE N N sing 
+CE2 CZ   PHE Y N sing 
+CE2 HE2  PHE N N sing 
+CZ  HZ   PHE N N sing 
+OXT HXT  PHE N N sing 
+N   CA   PRO N N sing 
+N   CD   PRO N N sing 
+N   H    PRO N N sing 
+CA  C    PRO N N sing 
+CA  CB   PRO N N sing 
+CA  HA   PRO N N sing 
+C   O    PRO N N doub 
+C   OXT  PRO N N sing 
+CB  CG   PRO N N sing 
+CB  HB2  PRO N N sing 
+CB  HB3  PRO N N sing 
+CG  CD   PRO N N sing 
+CG  HG2  PRO N N sing 
+CG  HG3  PRO N N sing 
+CD  HD2  PRO N N sing 
+CD  HD3  PRO N N sing 
+OXT HXT  PRO N N sing 
+N   CA   SER N N sing 
+N   H    SER N N sing 
+N   H2   SER N N sing 
+CA  C    SER N N sing 
+CA  CB   SER N N sing 
+CA  HA   SER N N sing 
+C   O    SER N N doub 
+C   OXT  SER N N sing 
+CB  OG   SER N N sing 
+CB  HB2  SER N N sing 
+CB  HB3  SER N N sing 
+OG  HG   SER N N sing 
+OXT HXT  SER N N sing 
+S   O1   SO4 N N doub 
+S   O2   SO4 N N doub 
+S   O3   SO4 N N sing 
+S   O4   SO4 N N sing 
+C   C1   TAM N N sing 
+C   C2   TAM N N sing 
+C   C3   TAM N N sing 
+C   N    TAM N N sing 
+C1  C4   TAM N N sing 
+C1  H11  TAM N N sing 
+C1  H12  TAM N N sing 
+C2  C5   TAM N N sing 
+C2  H21  TAM N N sing 
+C2  H22  TAM N N sing 
+C3  C6   TAM N N sing 
+C3  H31  TAM N N sing 
+C3  H32  TAM N N sing 
+C4  O4   TAM N N sing 
+C4  H41  TAM N N sing 
+C4  H42  TAM N N sing 
+C5  O5   TAM N N sing 
+C5  H51  TAM N N sing 
+C5  H52  TAM N N sing 
+C6  O6   TAM N N sing 
+C6  H61  TAM N N sing 
+C6  H62  TAM N N sing 
+N   HN1  TAM N N sing 
+N   HN2  TAM N N sing 
+O4  HO4  TAM N N sing 
+O5  HO5  TAM N N sing 
+O6  HO6  TAM N N sing 
+N   CA   THR N N sing 
+N   H    THR N N sing 
+N   H2   THR N N sing 
+CA  C    THR N N sing 
+CA  CB   THR N N sing 
+CA  HA   THR N N sing 
+C   O    THR N N doub 
+C   OXT  THR N N sing 
+CB  OG1  THR N N sing 
+CB  CG2  THR N N sing 
+CB  HB   THR N N sing 
+OG1 HG1  THR N N sing 
+CG2 HG21 THR N N sing 
+CG2 HG22 THR N N sing 
+CG2 HG23 THR N N sing 
+OXT HXT  THR N N sing 
+N   CA   TRP N N sing 
+N   H    TRP N N sing 
+N   H2   TRP N N sing 
+CA  C    TRP N N sing 
+CA  CB   TRP N N sing 
+CA  HA   TRP N N sing 
+C   O    TRP N N doub 
+C   OXT  TRP N N sing 
+CB  CG   TRP N N sing 
+CB  HB2  TRP N N sing 
+CB  HB3  TRP N N sing 
+CG  CD1  TRP Y N doub 
+CG  CD2  TRP Y N sing 
+CD1 NE1  TRP Y N sing 
+CD1 HD1  TRP N N sing 
+CD2 CE2  TRP Y N doub 
+CD2 CE3  TRP Y N sing 
+NE1 CE2  TRP Y N sing 
+NE1 HE1  TRP N N sing 
+CE2 CZ2  TRP Y N sing 
+CE3 CZ3  TRP Y N doub 
+CE3 HE3  TRP N N sing 
+CZ2 CH2  TRP Y N doub 
+CZ2 HZ2  TRP N N sing 
+CZ3 CH2  TRP Y N sing 
+CZ3 HZ3  TRP N N sing 
+CH2 HH2  TRP N N sing 
+OXT HXT  TRP N N sing 
+N   CA   TYR N N sing 
+N   H    TYR N N sing 
+N   H2   TYR N N sing 
+CA  C    TYR N N sing 
+CA  CB   TYR N N sing 
+CA  HA   TYR N N sing 
+C   O    TYR N N doub 
+C   OXT  TYR N N sing 
+CB  CG   TYR N N sing 
+CB  HB2  TYR N N sing 
+CB  HB3  TYR N N sing 
+CG  CD1  TYR Y N doub 
+CG  CD2  TYR Y N sing 
+CD1 CE1  TYR Y N sing 
+CD1 HD1  TYR N N sing 
+CD2 CE2  TYR Y N doub 
+CD2 HD2  TYR N N sing 
+CE1 CZ   TYR Y N doub 
+CE1 HE1  TYR N N sing 
+CE2 CZ   TYR Y N sing 
+CE2 HE2  TYR N N sing 
+CZ  OH   TYR N N sing 
+OH  HH   TYR N N sing 
+OXT HXT  TYR N N sing 
+N   CA   VAL N N sing 
+N   H    VAL N N sing 
+N   H2   VAL N N sing 
+CA  C    VAL N N sing 
+CA  CB   VAL N N sing 
+CA  HA   VAL N N sing 
+C   O    VAL N N doub 
+C   OXT  VAL N N sing 
+CB  CG1  VAL N N sing 
+CB  CG2  VAL N N sing 
+CB  HB   VAL N N sing 
+CG1 HG11 VAL N N sing 
+CG1 HG12 VAL N N sing 
+CG1 HG13 VAL N N sing 
+CG2 HG21 VAL N N sing 
+CG2 HG22 VAL N N sing 
+CG2 HG23 VAL N N sing 
+OXT HXT  VAL N N sing 
+#
+_entity.id               3
+_entity.pdbx_description "Melanoma peptide"
+_entity.type             polymer
+#
+_entity_poly.entity_id      3
+_entity_poly.pdbx_strand_id C
+_entity_poly.type           polypeptide(L)
+#
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.hetero
+_entity_poly_seq.mon_id
+_entity_poly_seq.num
+3 n GLU 1  
+3 n LEU 2  
+3 n ALA 3  
+3 n ALA 4  
+3 n ILE 5  
+3 n GLY 6  
+3 n ILE 7  
+3 n LEU 8  
+3 n THR 9  
+3 n VAL 10 
+#
+_exptl.method "X-RAY DIFFRACTION"
+#
+_pdbx_audit_revision_history.revision_date 2013-05-29
+#
+_pdbx_database_status.recvd_initial_deposition_date 2013-05-29
+#
+loop_
+_pdbx_poly_seq_scheme.asym_id
+_pdbx_poly_seq_scheme.auth_seq_num
+_pdbx_poly_seq_scheme.entity_id
+_pdbx_poly_seq_scheme.hetero
+_pdbx_poly_seq_scheme.mon_id
+_pdbx_poly_seq_scheme.pdb_ins_code
+_pdbx_poly_seq_scheme.pdb_seq_num
+_pdbx_poly_seq_scheme.pdb_strand_id
+_pdbx_poly_seq_scheme.seq_id
+C 1  3 n GLU . 1  C 1  
+C 2  3 n LEU . 2  C 2  
+C 3  3 n ALA . 3  C 3  
+C 4  3 n ALA . 4  C 4  
+C 5  3 n ILE . 5  C 5  
+C 6  3 n GLY . 6  C 6  
+C 7  3 n ILE . 7  C 7  
+C 8  3 n LEU . 8  C 8  
+C 9  3 n THR . 9  C 9  
+C 10 3 n VAL . 10 C 10 
+#
+_pdbx_struct_assembly.details            author_and_software_defined_assembly
+_pdbx_struct_assembly.id                 1
+_pdbx_struct_assembly.method_details     PISA
+_pdbx_struct_assembly.oligomeric_count   5
+_pdbx_struct_assembly.oligomeric_details pentameric
+#
+_pdbx_struct_assembly_gen.assembly_id     1
+_pdbx_struct_assembly_gen.asym_id_list    A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V
+_pdbx_struct_assembly_gen.oper_expression 1
+#
+_pdbx_struct_oper_list.id                 1
+_pdbx_struct_oper_list.matrix[1][1]       1.0000000000
+_pdbx_struct_oper_list.matrix[1][2]       0.0000000000
+_pdbx_struct_oper_list.matrix[1][3]       0.0000000000
+_pdbx_struct_oper_list.matrix[2][1]       0.0000000000
+_pdbx_struct_oper_list.matrix[2][2]       1.0000000000
+_pdbx_struct_oper_list.matrix[2][3]       0.0000000000
+_pdbx_struct_oper_list.matrix[3][1]       0.0000000000
+_pdbx_struct_oper_list.matrix[3][2]       0.0000000000
+_pdbx_struct_oper_list.matrix[3][3]       1.0000000000
+_pdbx_struct_oper_list.name               1_555
+_pdbx_struct_oper_list.symmetry_operation x,y,z
+_pdbx_struct_oper_list.type               "identity operation"
+_pdbx_struct_oper_list.vector[1]          0.0000000000
+_pdbx_struct_oper_list.vector[2]          0.0000000000
+_pdbx_struct_oper_list.vector[3]          0.0000000000
+#
+_refine.ls_d_res_high 2.46
+#
+_software.classification other
+_software.name           "DeepMind Structure Class"
+_software.pdbx_ordinal   1
+_software.version        2.0.0
+#
+_struct_asym.entity_id 3
+_struct_asym.id        C
+#
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1  N N   . GLU C 3 1  ? 50.050 -14.510 31.716 1.00 34.92 1  C 1 
+ATOM 2  C CA  . GLU C 3 1  ? 49.296 -13.322 32.150 1.00 33.88 1  C 1 
+ATOM 3  C C   . GLU C 3 1  ? 49.984 -12.017 31.693 1.00 33.22 1  C 1 
+ATOM 4  O O   . GLU C 3 1  ? 50.985 -11.583 32.287 1.00 30.38 1  C 1 
+ATOM 5  C CB  . GLU C 3 1  ? 49.185 -13.333 33.675 1.00 37.22 1  C 1 
+ATOM 6  C CG  . GLU C 3 1  ? 48.470 -12.107 34.279 1.00 42.51 1  C 1 
+ATOM 7  C CD  . GLU C 3 1  ? 46.987 -12.077 34.012 1.00 37.50 1  C 1 
+ATOM 8  O OE1 . GLU C 3 1  ? 46.406 -13.138 33.658 1.00 45.24 1  C 1 
+ATOM 9  O OE2 . GLU C 3 1  ? 46.372 -11.031 34.297 1.00 46.17 1  C 1 
+ATOM 10 N N   . LEU C 3 2  ? 49.420 -11.366 30.687 1.00 31.22 2  C 1 
+ATOM 11 C CA  . LEU C 3 2  ? 49.989 -10.095 30.197 1.00 27.13 2  C 1 
+ATOM 12 C C   . LEU C 3 2  ? 49.898 -9.017  31.248 1.00 28.32 2  C 1 
+ATOM 13 O O   . LEU C 3 2  ? 48.963 -9.017  32.094 1.00 28.12 2  C 1 
+ATOM 14 C CB  . LEU C 3 2  ? 49.240 -9.604  28.937 1.00 25.95 2  C 1 
+ATOM 15 C CG  . LEU C 3 2  ? 49.363 -10.379 27.631 1.00 22.06 2  C 1 
+ATOM 16 C CD1 . LEU C 3 2  ? 48.319 -9.895  26.607 1.00 17.04 2  C 1 
+ATOM 17 C CD2 . LEU C 3 2  ? 50.739 -10.279 27.078 1.00 21.06 2  C 1 
+ATOM 18 N N   . ALA C 3 3  ? 50.831 -8.057  31.181 1.00 31.63 3  C 1 
+ATOM 19 C CA  . ALA C 3 3  ? 50.801 -6.876  32.080 1.00 28.56 3  C 1 
+ATOM 20 C C   . ALA C 3 3  ? 49.586 -6.089  31.754 1.00 23.05 3  C 1 
+ATOM 21 O O   . ALA C 3 3  ? 49.252 -5.936  30.589 1.00 27.25 3  C 1 
+ATOM 22 C CB  . ALA C 3 3  ? 51.996 -6.022  31.852 1.00 25.79 3  C 1 
+ATOM 23 N N   . ALA C 3 4  ? 48.905 -5.599  32.772 1.00 22.49 4  C 1 
+ATOM 24 C CA  . ALA C 3 4  ? 47.716 -4.758  32.581 1.00 26.36 4  C 1 
+ATOM 25 C C   . ALA C 3 4  ? 47.960 -3.386  33.178 1.00 26.33 4  C 1 
+ATOM 26 O O   . ALA C 3 4  ? 47.056 -2.681  33.429 1.00 27.99 4  C 1 
+ATOM 27 C CB  . ALA C 3 4  ? 46.451 -5.405  33.229 1.00 21.48 4  C 1 
+ATOM 28 N N   . ILE C 3 5  ? 49.193 -3.128  33.557 1.00 29.85 5  C 1 
+ATOM 29 C CA  . ILE C 3 5  ? 49.600 -1.846  34.050 1.00 23.96 5  C 1 
+ATOM 30 C C   . ILE C 3 5  ? 51.054 -1.610  33.600 1.00 26.60 5  C 1 
+ATOM 31 O O   . ILE C 3 5  ? 51.712 -2.523  33.137 1.00 24.77 5  C 1 
+ATOM 32 C CB  . ILE C 3 5  ? 49.505 -1.758  35.545 1.00 32.02 5  C 1 
+ATOM 33 C CG1 . ILE C 3 5  ? 50.472 -2.768  36.226 1.00 31.78 5  C 1 
+ATOM 34 C CG2 . ILE C 3 5  ? 47.998 -1.969  36.014 1.00 27.97 5  C 1 
+ATOM 35 C CD1 . ILE C 3 5  ? 50.484 -2.653  37.818 1.00 20.97 5  C 1 
+ATOM 36 N N   . GLY C 3 6  ? 51.515 -0.372  33.698 1.00 26.93 6  C 1 
+ATOM 37 C CA  . GLY C 3 6  ? 52.864 -0.026  33.324 1.00 27.97 6  C 1 
+ATOM 38 C C   . GLY C 3 6  ? 53.187 -0.071  31.849 1.00 28.04 6  C 1 
+ATOM 39 O O   . GLY C 3 6  ? 54.353 -0.026  31.478 1.00 30.27 6  C 1 
+ATOM 40 N N   . ILE C 3 7  ? 52.157 -0.074  31.007 1.00 26.84 7  C 1 
+ATOM 41 C CA  . ILE C 3 7  ? 52.339 -0.124  29.567 1.00 27.67 7  C 1 
+ATOM 42 C C   . ILE C 3 7  ? 51.822 1.161   28.919 1.00 35.01 7  C 1 
+ATOM 43 O O   . ILE C 3 7  ? 50.625 1.291   28.630 1.00 35.70 7  C 1 
+ATOM 44 C CB  . ILE C 3 7  ? 51.612 -1.313  28.961 1.00 26.07 7  C 1 
+ATOM 45 C CG1 . ILE C 3 7  ? 52.116 -2.615  29.580 1.00 27.89 7  C 1 
+ATOM 46 C CG2 . ILE C 3 7  ? 51.794 -1.335  27.445 1.00 28.71 7  C 1 
+ATOM 47 C CD1 . ILE C 3 7  ? 53.626 -2.864  29.400 1.00 33.83 7  C 1 
+ATOM 48 N N   . LEU C 3 8  ? 52.737 2.094   28.674 1.00 32.73 8  C 1 
+ATOM 49 C CA  . LEU C 3 8  ? 52.397 3.368   28.093 1.00 30.68 8  C 1 
+ATOM 50 C C   . LEU C 3 8  ? 53.076 3.600   26.806 1.00 27.31 8  C 1 
+ATOM 51 O O   . LEU C 3 8  ? 54.067 2.951   26.493 1.00 28.60 8  C 1 
+ATOM 52 C CB  . LEU C 3 8  ? 52.775 4.514   29.045 1.00 30.75 8  C 1 
+ATOM 53 C CG  . LEU C 3 8  ? 51.809 4.802   30.175 1.00 39.96 8  C 1 
+ATOM 54 C CD1 . LEU C 3 8  ? 51.604 3.563   31.071 1.00 33.39 8  C 1 
+ATOM 55 C CD2 . LEU C 3 8  ? 52.300 6.010   30.983 1.00 22.45 8  C 1 
+ATOM 56 N N   . THR C 3 9  ? 52.595 4.611   26.077 1.00 26.63 9  C 1 
+ATOM 57 C CA  . THR C 3 9  ? 53.173 4.970   24.829 1.00 33.87 9  C 1 
+ATOM 58 C C   . THR C 3 9  ? 54.454 5.703   25.139 1.00 32.74 9  C 1 
+ATOM 59 O O   . THR C 3 9  ? 54.618 6.217   26.232 1.00 30.68 9  C 1 
+ATOM 60 C CB  . THR C 3 9  ? 52.219 5.851   23.966 1.00 32.27 9  C 1 
+ATOM 61 O OG1 . THR C 3 9  ? 51.968 7.108   24.626 1.00 33.03 9  C 1 
+ATOM 62 C CG2 . THR C 3 9  ? 50.949 5.165   23.764 1.00 39.86 9  C 1 
+ATOM 63 N N   . VAL C 3 10 ? 55.378 5.693   24.187 1.00 33.24 10 C 1 
+ATOM 64 C CA  . VAL C 3 10 ? 56.692 6.320   24.362 1.00 35.38 10 C 1 
+ATOM 65 C C   . VAL C 3 10 ? 56.603 7.831   24.237 1.00 39.75 10 C 1 
+ATOM 66 O O   . VAL C 3 10 ? 57.610 8.568   24.468 1.00 40.87 10 C 1 
+ATOM 67 C CB  . VAL C 3 10 ? 57.694 5.777   23.328 1.00 35.22 10 C 1 
+ATOM 68 C CG1 . VAL C 3 10 ? 57.794 4.225   23.436 1.00 28.83 10 C 1 
+ATOM 69 C CG2 . VAL C 3 10 ? 57.287 6.164   21.972 1.00 25.42 10 C 1 
+ATOM 70 O OXT . VAL C 3 10 ? 55.505 8.372   23.912 1.00 37.16 10 C 1 
+#

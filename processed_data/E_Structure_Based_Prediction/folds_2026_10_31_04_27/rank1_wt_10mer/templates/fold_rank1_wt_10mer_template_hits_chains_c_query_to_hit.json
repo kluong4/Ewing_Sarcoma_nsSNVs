@@ -1,0 +1,110 @@
+
+[{
+ "name": "fold_rank1_wt_10mer_template_hit_0_chains_c.cif",
+ "queryIndices": [
+  5,
+  4,
+  7,
+  3,
+  8,
+  2,
+  9,
+  1,
+  6,
+  0
+ ],
+ "templateIndices": [
+  148,
+  147,
+  150,
+  146,
+  151,
+  145,
+  152,
+  144,
+  149,
+  143
+ ]
+}
+,{
+ "name": "fold_rank1_wt_10mer_template_hit_1_chains_c.cif",
+ "queryIndices": [
+  5,
+  4,
+  7,
+  3,
+  8,
+  2,
+  1,
+  9,
+  6,
+  0
+ ],
+ "templateIndices": [
+  147,
+  146,
+  149,
+  145,
+  150,
+  144,
+  143,
+  151,
+  148,
+  142
+ ]
+}
+,{
+ "name": "fold_rank1_wt_10mer_template_hit_2_chains_c.cif",
+ "queryIndices": [
+  5,
+  4,
+  7,
+  3,
+  8,
+  2,
+  9,
+  1,
+  6,
+  0
+ ],
+ "templateIndices": [
+  151,
+  150,
+  153,
+  149,
+  154,
+  148,
+  155,
+  147,
+  152,
+  146
+ ]
+}
+,{
+ "name": "fold_rank1_wt_10mer_template_hit_3_chains_c.cif",
+ "queryIndices": [
+  5,
+  4,
+  7,
+  3,
+  8,
+  2,
+  9,
+  1,
+  6,
+  0
+ ],
+ "templateIndices": [
+  147,
+  146,
+  149,
+  145,
+  150,
+  144,
+  151,
+  143,
+  148,
+  142
+ ]
+}
+]

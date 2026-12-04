@@ -1,0 +1,162 @@
+INPUT SEQUENCE QC SUMMARY
+2026-12-01 15:02:12
+R version 4.6.0 (2026-04-24)
+
+Input table:       processed_data/B_Proteins/Protein_Sequences.csv
+Peptide FASTA:     processed_data/C_Peptides/peptides.fasta
+Peptide metadata:  processed_data/C_Peptides/peptide_metadata.csv
+Peptide lengths:   8-11
+
+CHECKS (hard checks must have 0 failures; info rows are reported only)
+ section        check                                                                     
+ Peptide        Header parses (event_type_Nmer_start-end)                                 
+ Peptide        Only valid amino-acid letters                                             
+ Peptide        Length within 8-11                                                        
+ Peptide        Sequence length matches header length                                     
+ Peptide        Coordinates consistent (end - start + 1 = length)                         
+ Peptide        peptide_id unique                                                         
+ Peptide        Linked to a source variant                                                
+ Peptide        Window lies within the protein                                            
+ Peptide        Window contains the variant position                                      
+ Peptide        Peptide equals the source protein at its coordinates                      
+ Peptide        Mutant peptide carries Mut_AA / WT peptide carries WT_AA at variant offset
+ Peptide        Every mutant peptide has a WT peptide at identical coordinates            
+ Peptide        Every WT peptide has a mutant peptide at identical coordinates            
+ Peptide        Mutant and WT peptide differ at exactly one residue                       
+ Peptide        Peptides in FASTA                                                         
+ Peptide        Mutant peptides                                                           
+ Peptide        WT peptides                                                               
+ Peptide        Unique peptide sequences overall                                          
+ Peptide        Mutant sequences shared by >1 peptide_id                                  
+ Peptide        WT sequences that are also a mutant sequence elsewhere                    
+ Peptide        Metadata has all required columns                                         
+ Peptide        Every FASTA ID is in metadata                                             
+ Peptide        Every metadata ID is in FASTA                                             
+ Peptide        FASTA and metadata sequences identical                                    
+ Peptide        Metadata length equals sequence length                                    
+ Peptide        Metadata source_event_id matches header                                   
+ Peptide        Metadata peptide_type matches header                                      
+ Source protein WT and mutant proteins contain only valid amino-acid letters              
+ Source protein WT and mutant protein have equal length                                   
+ Source protein WT and mutant protein differ at exactly one residue                       
+ Source protein The single protein difference is at protein_position                      
+ Source protein Peptide-level variant position equals source protein position             
+ Variant        Number of variants equals expected                                        
+ Variant        Every variant has at least one peptide                                    
+ Variant        Mutant and WT peptide counts match the expected window count              
+ Variant        Single consistent variant position per variant                            
+ Variant        Variants with fewer than 38 windows (near a terminus)                     
+ Variant        Total expected mutant peptides                                            
+ Variant        Total observed mutant / WT peptides                                       
+ Variant        Reference total if all variants had 38 windows                            
+ n_fail level note                 
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+ NA     info  1514                 
+ NA     info  757                  
+ NA     info  757                  
+ NA     info  1428                 
+ NA     info  0                    
+ NA     info  0                    
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard                       
+  0     hard  found 20, expected 20
+  0     hard                       
+  0     hard                       
+  0     hard                       
+ NA     info  1                    
+ NA     info  757                  
+ NA     info  757 / 757            
+ NA     info  760 per type         
+
+PER-VARIANT COMPLETENESS
+     source_event_id    gene protein_change protein_position n_mut n_wt n_8mer n_9mer n_10mer
+  chr7_140453136_A_T    BRAF          V600E              600    38   38      8      9      10
+  chr7_148508728_A_G    EZH2          Y646H              646    38   38      8      9      10
+   chr8_38274851_T_C   FGFR1          N544D              544    38   38      8      9      10
+  chr7_116417499_C_A     MET         H1106N             1106    38   38      8      9      10
+  chr9_139412233_A_G  NOTCH1          I471T              471    38   38      8      9      10
+  chr3_178921549_T_G  PIK3CA          V344G              344    38   38      8      9      10
+  chr10_89692993_G_T    PTEN          R159S              159    38   38      8      9      10
+    chr7_6441974_C_T    RAC1          A178V              178    38   38      8      9      10
+  chr22_24176339_G_A SMARCB1          R377H              377    35   35      8      9       9
+  chr7_128846387_T_C     SMO          I408T              408    38   38      8      9      10
+   chr17_7577121_G_A    TP53          R273C              273    38   38      8      9      10
+   chr17_7577130_A_G    TP53          F270L              270    38   38      8      9      10
+   chr17_7577535_C_A    TP53          R249M              249    38   38      8      9      10
+   chr17_7577547_C_A    TP53          G245V              245    38   38      8      9      10
+   chr17_7578190_T_C    TP53          Y220C              220    38   38      8      9      10
+   chr17_7578265_A_G    TP53          I195T              195    38   38      8      9      10
+   chr17_7578403_C_A    TP53          C176F              176    38   38      8      9      10
+   chr17_7578403_C_T    TP53          C176Y              176    38   38      8      9      10
+   chr17_7578526_C_A    TP53          C135F              135    38   38      8      9      10
+ chr11_102080254_C_T    YAP1          R331W              331    38   38      8      9      10
+ n_11mer n_pairs expected_mut variant_positions one_variant_position complete_vs_expected
+      11      38           38               600                 TRUE                 TRUE
+      11      38           38               646                 TRUE                 TRUE
+      11      38           38               544                 TRUE                 TRUE
+      11      38           38              1106                 TRUE                 TRUE
+      11      38           38               471                 TRUE                 TRUE
+      11      38           38               344                 TRUE                 TRUE
+      11      38           38               159                 TRUE                 TRUE
+      11      38           38               178                 TRUE                 TRUE
+       9      35           35               377                 TRUE                 TRUE
+      11      38           38               408                 TRUE                 TRUE
+      11      38           38               273                 TRUE                 TRUE
+      11      38           38               270                 TRUE                 TRUE
+      11      38           38               249                 TRUE                 TRUE
+      11      38           38               245                 TRUE                 TRUE
+      11      38           38               220                 TRUE                 TRUE
+      11      38           38               195                 TRUE                 TRUE
+      11      38           38               176                 TRUE                 TRUE
+      11      38           38               176                 TRUE                 TRUE
+      11      38           38               135                 TRUE                 TRUE
+      11      38           38               331                 TRUE                 TRUE
+ full_38 near_terminus
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+   FALSE          TRUE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+    TRUE         FALSE
+
+Peptide rows failing any row-level check: 0
+NOTE: 1 variant(s) lie near a protein terminus and have <38 windows; this is expected, not an error.
+
+OVERALL HARD-CHECK STATUS: PASS

@@ -1,0 +1,21 @@
+gene,source_event_id,chr,pos,ref,alt,transcript_id,codon_change,protein_id,protein_change,oncogenicity,AlphaMissense,SIFT,PolyPhen,mutation_effect
+BRAF,chr7_140453136_A_T,7,140453136,A,T,NM_004333.6,c.1799T>A,NP_004324.2,p.V600E,Oncogenic,pathogenic,deleterious,probably_damaging,Gain-of-function
+EZH2,chr7_148508728_A_G,7,148508728,A,G,NM_004456.5,c.1936T>C,NP_004447.2,p.Y646H,Oncogenic,pathogenic,deleterious,possibly_damaging,Likely Gain-of-function
+FGFR1,chr8_38274851_T_C,8,38274851,T,C,NM_001174063.2,c.A1630G,NP_001167534.1,p.N544D,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Gain-of-function
+MET,chr7_116417499_C_A,7,116417499,C,A,NM_000245.4,c.C3316A,NP_000236.2,p.H1106N,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Gain-of-function
+NOTCH1,chr9_139412233_A_G,9,139412233,A,G,NM_017617.5,c.1412T>C,NP_060087.3,p.I471T,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Unknown
+PIK3CA,chr3_178921549_T_G,3,178921549,T,G,NM_006218.4,c.1031T>G,NP_006209.2,p.V344G,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Gain-of-function
+PTEN,chr10_89692993_G_T,10,89692993,G,T,NM_000314.8,c.477G>T,NP_000305.3,p.R159S,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+RAC1,chr7_6441974_C_T,7,6441974,C,T,NM_018890.4,c.533C>T,NP_061485.1,p.A178V,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Unknown
+SMARCB1,chr22_24176339_G_A,22,24176339,G,A,NM_003073.5,c.1130G>A,NP_003064.2,p.R377H,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+SMO,chr7_128846387_T_C,7,128846387,T,C,NM_005631.5,c.1223T>C,NP_005622.1,p.I408T,Likely Oncogenic,pathogenic,deleterious,possibly_damaging,Likely Gain-of-function
+TP53,chr17_7577121_G_A,17,7577121,G,A,NM_000546.6,c.817C>T,NP_000537.3,p.R273C,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+TP53,chr17_7577130_A_G,17,7577130,A,G,NM_000546.6,c.808T>C,NP_000537.3,p.F270L,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+TP53,chr17_7577535_C_A,17,7577535,C,A,NM_000546.6,c.746G>T,NP_000537.3,p.R249M,Likely Oncogenic,pathogenic,deleterious,possibly_damaging,Likely Loss-of-function
+TP53,chr17_7577547_C_A,17,7577547,C,A,NM_000546.6,c.734G>T,NP_000537.3,p.G245V,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+TP53,chr17_7578190_T_C,17,7578190,T,C,NM_000546.6,c.659A>G,NP_000537.3,p.Y220C,Oncogenic,pathogenic,deleterious,probably_damaging,Loss-of-function
+TP53,chr17_7578265_A_G,17,7578265,A,G,NM_000546.6,c.584T>C,NP_000537.3,p.I195T,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+TP53,chr17_7578403_C_A,17,7578403,C,A,NM_000546.6,c.527G>T,NP_000537.3,p.C176F,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Loss-of-function
+TP53,chr17_7578403_C_T,17,7578403,C,T,NM_000546.6,c.527G>A,NP_000537.3,p.C176Y,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+TP53,chr17_7578526_C_A,17,7578526,C,A,NM_000546.6,c.404G>T,NP_000537.3,p.C135F,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Loss-of-function
+YAP1,chr11_102080254_C_T,11,102080254,C,T,NM_001130145.3,c.991C>T,NP_001123617.1,p.R331W,Likely Oncogenic,pathogenic,deleterious,probably_damaging,Likely Gain-of-function

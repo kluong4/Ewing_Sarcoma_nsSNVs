@@ -1,0 +1,16 @@
+{
+  "molecule1": "receptor_HLA_A.pdb",
+  "molecule1_segid": "A",
+  "molecule2": "rank1_mut_10mer/peptide_ensemble.pdb",
+  "molecule2_segid": "B",
+  "peptide_N_terminus": "NH3+",
+  "peptide_C_terminus": "COO-",
+  "peptide_cyclic": false,
+  "peptide_fully_flexible_residues": [
+    1,
+    10
+  ],
+  "restraints_status": "candidate; inspect groove selection and native redocking first",
+  "receptor_scope": "HLA heavy chain only; beta-2-microglobulin not included",
+  "receptor_terminal_policy": "choose explicitly; truncated heavy-chain C terminus is not native"
+}

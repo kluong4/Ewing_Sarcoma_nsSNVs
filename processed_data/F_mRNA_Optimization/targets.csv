@@ -1,0 +1,3 @@
+target_id,accession,variant,pep_start,pep_end,mutant_peptide
+rank1,NM_000546.6,c.734G>T,236,245,YMCNSSCMGV
+rank2,NM_000546.6,c.746G>T,248,257,RMPILTIITL

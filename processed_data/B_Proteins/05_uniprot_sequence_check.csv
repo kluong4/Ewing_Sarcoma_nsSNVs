@@ -1,0 +1,13 @@
+gene,transcript,uniprot_id,uniprot_accession,uniprot_length,transcript_length,sequence_status,features_dropped,features_drawn,uniprot_release
+BRAF,NM_004333.6,P15056,P15056,766,766,identical,0,3,UniProt release 2026_03; downloaded 2026-10-23
+EZH2,NM_004456.5,Q15910-2,Q15910,746,751,canonical features remapped to Q15910-2,0,2,UniProt release 2026_03; downloaded 2026-10-23
+FGFR1,NM_001174063.2,P11362-2,P11362,822,820,canonical features remapped to P11362-2,3,5,UniProt release 2026_03; downloaded 2026-10-23
+MET,NM_000245.4,P08581,P08581,1390,1390,identical,0,6,UniProt release 2026_03; downloaded 2026-10-23
+NOTCH1,NM_017617.5,P46531,P46531,2555,2555,identical,0,4,UniProt release 2026_03; downloaded 2026-10-23
+PIK3CA,NM_006218.4,P42336,P42336,1068,1068,identical,0,5,UniProt release 2026_03; downloaded 2026-10-23
+PTEN,NM_000314.8,P60484,P60484,403,403,identical,0,3,UniProt release 2026_03; downloaded 2026-10-23
+RAC1,NM_018890.4,P63000-2,P63000,192,211,canonical features remapped to P63000-2,0,2,UniProt release 2026_03; downloaded 2026-10-23
+SMARCB1,NM_003073.5,Q12824,Q12824,385,385,identical,0,3,UniProt release 2026_03; downloaded 2026-10-23
+SMO,NM_005631.5,Q99835,Q99835,787,787,identical,0,3,UniProt release 2026_03; downloaded 2026-10-23
+TP53,NM_000546.6,P04637,P04637,393,393,identical,0,6,UniProt release 2026_03; downloaded 2026-10-23
+YAP1,NM_001130145.3,P46937,P46937,504,504,identical,0,4,UniProt release 2026_03; downloaded 2026-10-23

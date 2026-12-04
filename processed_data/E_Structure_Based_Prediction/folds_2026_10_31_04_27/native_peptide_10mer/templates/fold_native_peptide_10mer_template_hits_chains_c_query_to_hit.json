@@ -1,0 +1,110 @@
+
+[{
+ "name": "fold_native_peptide_10mer_template_hit_0_chains_c.cif",
+ "queryIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ],
+ "templateIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ]
+}
+,{
+ "name": "fold_native_peptide_10mer_template_hit_1_chains_c.cif",
+ "queryIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ],
+ "templateIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ]
+}
+,{
+ "name": "fold_native_peptide_10mer_template_hit_2_chains_c.cif",
+ "queryIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ],
+ "templateIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ]
+}
+,{
+ "name": "fold_native_peptide_10mer_template_hit_3_chains_c.cif",
+ "queryIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ],
+ "templateIndices": [
+  8,
+  6,
+  2,
+  1,
+  3,
+  7,
+  0,
+  4,
+  9,
+  5
+ ]
+}
+]

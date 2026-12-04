@@ -1,0 +1,18 @@
+{
+  "reference": "1JF1",
+  "sources": [
+    "/Users/kimluong/Desktop/Practicum/Ewing_Sarcoma_nsSNVs/source_data/1jf1.pdb"
+  ],
+  "native_peptide": "ELAGIGILTV",
+  "reference_chains": {
+    "HLA": "A",
+    "peptide": "C"
+  },
+  "target_segids": {
+    "HLA": "A",
+    "peptide": "B"
+  },
+  "margin_A": 1.0,
+  "strategy": "Three nearby non-collinear HLA CA atoms per peptide anchor CA",
+  "caveat": "Exploratory template-derived backbone placement; not validation of binding or side-chain anchoring."
+}

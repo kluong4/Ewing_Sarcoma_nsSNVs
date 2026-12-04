@@ -1,0 +1,1 @@
+peptide_id,peptide_sequence,chk_header_parse,chk_valid_aa,chk_length_range,chk_len_matches,chk_coord_len,chk_id_unique,chk_source_linked,chk_within_protein,chk_contains_var,chk_matches_source,chk_residue

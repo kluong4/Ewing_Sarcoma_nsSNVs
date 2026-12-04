@@ -1,0 +1,41 @@
+section,check,n_fail,level,note
+Peptide,Header parses (event_type_Nmer_start-end),0,hard,
+Peptide,Only valid amino-acid letters,0,hard,
+Peptide,Length within 8-11,0,hard,
+Peptide,Sequence length matches header length,0,hard,
+Peptide,Coordinates consistent (end - start + 1 = length),0,hard,
+Peptide,peptide_id unique,0,hard,
+Peptide,Linked to a source variant,0,hard,
+Peptide,Window lies within the protein,0,hard,
+Peptide,Window contains the variant position,0,hard,
+Peptide,Peptide equals the source protein at its coordinates,0,hard,
+Peptide,Mutant peptide carries Mut_AA / WT peptide carries WT_AA at variant offset,0,hard,
+Peptide,Every mutant peptide has a WT peptide at identical coordinates,0,hard,
+Peptide,Every WT peptide has a mutant peptide at identical coordinates,0,hard,
+Peptide,Mutant and WT peptide differ at exactly one residue,0,hard,
+Peptide,Peptides in FASTA,NA,info,1514
+Peptide,Mutant peptides,NA,info,757
+Peptide,WT peptides,NA,info,757
+Peptide,Unique peptide sequences overall,NA,info,1428
+Peptide,Mutant sequences shared by >1 peptide_id,NA,info,0
+Peptide,WT sequences that are also a mutant sequence elsewhere,NA,info,0
+Peptide,Metadata has all required columns,0,hard,
+Peptide,Every FASTA ID is in metadata,0,hard,
+Peptide,Every metadata ID is in FASTA,0,hard,
+Peptide,FASTA and metadata sequences identical,0,hard,
+Peptide,Metadata length equals sequence length,0,hard,
+Peptide,Metadata source_event_id matches header,0,hard,
+Peptide,Metadata peptide_type matches header,0,hard,
+Source protein,WT and mutant proteins contain only valid amino-acid letters,0,hard,
+Source protein,WT and mutant protein have equal length,0,hard,
+Source protein,WT and mutant protein differ at exactly one residue,0,hard,
+Source protein,The single protein difference is at protein_position,0,hard,
+Source protein,Peptide-level variant position equals source protein position,0,hard,
+Variant,Number of variants equals expected,0,hard,"found 20, expected 20"
+Variant,Every variant has at least one peptide,0,hard,
+Variant,Mutant and WT peptide counts match the expected window count,0,hard,
+Variant,Single consistent variant position per variant,0,hard,
+Variant,Variants with fewer than 38 windows (near a terminus),NA,info,1
+Variant,Total expected mutant peptides,NA,info,757
+Variant,Total observed mutant / WT peptides,NA,info,757 / 757
+Variant,Reference total if all variants had 38 windows,NA,info,760 per type

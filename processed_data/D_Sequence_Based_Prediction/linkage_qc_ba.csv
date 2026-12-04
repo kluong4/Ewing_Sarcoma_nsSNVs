@@ -1,0 +1,16 @@
+check,n_fail,level,note
+IEDB sequence names are all in peptide_metadata,0,hard,
+IEDB peptide equals the submitted sequence,0,hard,
+Every metadata peptide has a BA prediction,0,hard,
+Identical-sequence links share length/start/end with the submitted ID,0,hard,
+Allele is the shared allele for every prediction,0,hard,
+BA percentile and IC50 are present and numeric,0,hard,
+Peptide length within range,0,hard,
+Peptide ID length tag (e.g. 9mer) equals sequence length,0,hard,
+Metadata length column equals sequence length,0,hard,
+Link method (exact_id / identical_sequence),NA,info,exact_id 1428; identical_sequence 86
+Distinct sequences scored,NA,info,1428
+Prediction method,NA,info,"NetMHCpan 4.1 BA (2023.09), IEDB NG T Cell Class I"
+Every mutant peptide has a WT peptide at the same coordinates,0,hard,
+Mutant and WT peptide differ at exactly one residue,0,hard,
+Ranked candidates per tier,NA,info,1:1; 2:5

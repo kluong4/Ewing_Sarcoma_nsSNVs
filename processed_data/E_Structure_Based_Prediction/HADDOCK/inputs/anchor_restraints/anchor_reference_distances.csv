@@ -1,0 +1,7 @@
+native_anchor,native_pdb_residue,hla_residue,hla_atom,peptide_atom,distance_A,margin_A
+2,1,63,CA,CA,6.482,1.0
+2,1,66,CA,CA,6.736,1.0
+2,1,67,CA,CA,7.35,1.0
+10,9,143,CA,CA,5.084,1.0
+10,9,77,CA,CA,5.809,1.0
+10,9,80,CA,CA,7.183,1.0

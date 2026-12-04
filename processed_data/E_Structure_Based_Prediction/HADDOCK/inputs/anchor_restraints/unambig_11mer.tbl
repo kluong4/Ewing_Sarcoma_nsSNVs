@@ -1,0 +1,17 @@
+! Template-derived P2/Pomega CA positional restraints from bound 1JF1.
+! HLA segid A; target peptide segid B, numbered 1..length.
+! Six separate single-atom-pair restraints; no grouped OR selections.
+! Not side-chain insertion restraints; no central peptide restraints.
+! Non-10mer lengths assume the same canonical anchor backbone positions.
+assign (segid A and resid 63 and name CA)
+       (segid B and resid 2 and name CA) 6.482 1.000 1.000
+assign (segid A and resid 66 and name CA)
+       (segid B and resid 2 and name CA) 6.736 1.000 1.000
+assign (segid A and resid 67 and name CA)
+       (segid B and resid 2 and name CA) 7.350 1.000 1.000
+assign (segid A and resid 143 and name CA)
+       (segid B and resid 11 and name CA) 5.084 1.000 1.000
+assign (segid A and resid 77 and name CA)
+       (segid B and resid 11 and name CA) 5.809 1.000 1.000
+assign (segid A and resid 80 and name CA)
+       (segid B and resid 11 and name CA) 7.183 1.000 1.000
